@@ -1,7 +1,7 @@
 
 
-var name = prompt("ismingni kirit:")
-var age = +prompt("yoshingni kirit:")
+var name = prompt("ismingni kirit:").trim()
+var age = +prompt("yoshingni kirit:").trim()
  
 var a = "erkak"
 var b = "ayol"
@@ -11,9 +11,9 @@ var d = "yo'q"
 var gender = null 
 var question = null
 if (age >= 18 && age <= 28) {
- gender = prompt("jins:")
+ gender = prompt("jins:").trim()
 } if (gender === a) {
- question = prompt("armiyaga borganmisiz?")
+ question = prompt("armiyaga borganmisiz?").trim()
 }
 
 if (age >= 18 && age <= 28 && gender === a && question === d) {
